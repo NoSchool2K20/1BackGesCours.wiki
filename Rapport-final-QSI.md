@@ -1,8 +1,8 @@
 ## Sommaire
 1. [Contexte du projet](#contexte)
-2. Objectifs du projet
-3. Gestion de projet
-4. Réalisation technique
+2. [Objectifs du projet](#objectifs)
+3. [Gestion de projet](#gestion)
+4. [Réalisation technique](#realisation)
   <br>4.1. Réalisation
   <br>4.2. Qualité de code
   <br>4.3. Intégration
@@ -19,7 +19,7 @@ Dans le cadre de la réalisation de sa plateforme de cours à distance, l'entrep
 
 L’équipe de réalisation n'a eu aucun compte à rendre au client directement puisqu'une équipe DSI à été désignée comme coordinateurs. Lors de la phase de conception, il a été établi que notre équipe serait dépendante d'un service de gestion des droits auprès duquel nous devions authentifier l'accès à nos routes. 
 
-## Objectifs du projet
+## <a id="objectifs"></a>Objectifs du projet
 
 Dans le cadre de la réalisation des services, nous devions répondre aux Users Stories établies dans la documentation du projet No School suivantes : 
 
@@ -30,7 +30,7 @@ Dans le cadre de la réalisation des services, nous devions répondre aux Users 
 
 Nous nous sommes également rendu disponibles pour ajouter certaines fonctionnalités plus spécifiques pour les utilisateurs de nos services
 
-## Gestion de projet
+## <a id="gestion"></a>Gestion de projet
 
 Afin de gérer ce projet, nous avons décider de fonctionner en agilité et avons adapté la méthodologie pour qu'elle corresponde à notre typologie de projet. En effet, la taille réduite de l'équipe et la taille relativement petite du projet nous à permis d'ajouter des ticket techniques et d'ajuster certains tickets sans pour autant effectuer des itérations. Nous avons donc crée un système de ticketing sur Jira afin que chacun ai connaissance de l'avancement et le domaine d'étude de chacun. 
 

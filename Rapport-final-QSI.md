@@ -8,4 +8,3 @@
   4.3. Intégration
   4.4. Exploitation et Infrastructure
 5. Bilan du projet
-***

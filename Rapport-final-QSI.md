@@ -3,8 +3,8 @@
 2. Objectifs du projet
 3. Gestion de projet
 4. Réalisation technique
-  4.1. Réalisation
-  4.2. Qualité de code
-  4.3. Intégration
-  4.4. Exploitation et Infrastructure
+  <br>4.1. Réalisation
+  <br>4.2. Qualité de code
+  <br>4.3. Intégration
+  <br>4.4. Exploitation et Infrastructure
 5. Bilan du projet

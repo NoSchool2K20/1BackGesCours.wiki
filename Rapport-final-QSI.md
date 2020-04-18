@@ -42,4 +42,14 @@ En plus des weekly meeting mis en place par l'équipe DSI, nous effectuions des 
 
 Nous avons également mis en place un suivi plus approfondi pour les sujets jugés à risques avec des rencontres plus nombreuses afin d'établir les blocages et les régler promptement. Nous avons effectué ces rencontres sur Messenger ou Discord lorsque cela était nécessaire. 
 
+## Réalisation technique
+### Réalisation
 
+Afin de réaliser l'API de gestion des cours, nous avons opté pour la réalisation d'une API écrite en ReasonML et compilé en Javascript avec Bucklescript et NPM pour gestionnaire de dépendance. La réalisation initialement prévue en s'abstrayant des controllers grâce à GraphQL étant trop mal connue par notre équipe, nous nous sommes orientés vers une solution REST classique. 
+
+Nous nous sommes aidés de certaines librairies afin de réaliser cette API, notamment express pour la réalisation des controllers ou bien encore Knex pour simplifier les transactions avec la Base de données. Nous avions le choix entre plusieurs SGBD mais l'implémentation de notre stack technique ne nous imposant pas de choix particulier, nous avons choisi d'utiliser MySQL puisque gratuite et bien connue de nos équipes.
+
+ ### Qualité du code
+ ### Intégration
+ ### Exploitation et Infrastructure
+## Bilan du projet

@@ -37,8 +37,9 @@ Afin de gérer ce projet, nous avons décider de fonctionner en agilité et avon
 (Image du Jira)
 
 En plus des weekly meeting mis en place par l'équipe DSI, nous effectuions des weekly meetings juste après la rencontre précédemment citée afin de nous ajuster sur les objectifs pris lors de cette réunion. 
-
-(Image du discord)
+<img class="discord channel"
+     src="https://zupimages.net/viewer.php?id=20/19/6sq2.png"
+     alt="Discord, notre outil de communication privilégié">
 
 Nous avons également mis en place un suivi plus approfondi pour les sujets jugés à risques avec des rencontres plus nombreuses afin d'établir les blocages et les régler promptement. Nous avons effectué ces rencontres sur Messenger ou Discord lorsque cela était nécessaire. 
 

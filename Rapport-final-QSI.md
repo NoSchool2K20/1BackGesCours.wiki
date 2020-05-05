@@ -58,8 +58,23 @@ Nous avons rencontré quelques problématiques au niveau de l'intégration, nota
 Afin de nous assurer de la pérennité et la non régression de nos routes, nous avons décidé de mettre en place des tests d'intégration nous assurant que les codes de retour, que le format de retour et que le contenu de la réponse correspondent à ce qui est attendu. Pour ce faire, nous avons décidé d'utiliser les collections de tests d'intégration de Postman.
 <img class="postman"
      src="https://r00t4bl3.com/uploads/postman-295a12547c5f7c3320143dd0dbe54084.png"
-     alt="Postman nous a permi de réaliser nos tests en toute simplicité">
+     alt="Postman nous a permis de réaliser nos tests en toute simplicité">
+En effet, ces tests se prêtaient parfaitement à une inclusion à un pipeline d'intégration continue et nous permettait de les réaliser dans un langage connu, soit le Javascript. Les tests sont ensuite externalisés dans un fichier json nous permettant de recréer ces tests n'importe ou, dans un postman client aussi bien que dans une brique postman containérisée. 
+
+Afin d'assurer la qualité de code, nous avons également effectué de la relecture par les pairs, nous permettant de nous assurer que le code était correct et qu'aucune erreur ne s'y était glissée par inattention. Nous avons également mis en place un process de déploiement continu nous permettant de vérifier automatiquement le code poussé. Ce pipeline faisant également parti de la qualité mise en place sur le projet sera détaillé dans la prochaine partie. 
 
  ### <a id="integration"></a>Intégration
+
+Le choix de l’intégration ayant été largement conditionné par les problèmes techniques, nous nous sommes tourné vers la solution de GitLab nous permettant de lancer un job de déploiement. En effet, la solution nous permettant de nous baser sur des conteneurs docker nous à très largement simplifié la tache et nous a permis de contourner les problèmes apporté par d'autres système de CI.
+
+
  ### <a id="exploit"></a>Exploitation et Infrastructure
+
+Notre équipe ayant eu le choix de l'infrastructure de déploiement, nous nous sommes tourné vers une solution d’hébergement IaaS avec le provider de solution cloud d'Amazon, Amazon Web Services. 
+
+<img class="aws"
+     src="https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png"
+     alt="">
+
+Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure. 
 ## <a id="bilan"></a>Bilan du projet

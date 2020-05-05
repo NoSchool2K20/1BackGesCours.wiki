@@ -42,14 +42,22 @@ En plus des weekly meeting mis en place par l'équipe DSI, nous effectuions des 
 
 Nous avons également mis en place un suivi plus approfondi pour les sujets jugés à risques avec des rencontres plus nombreuses afin d'établir les blocages et les régler promptement. Nous avons effectué ces rencontres sur Messenger ou Discord lorsque cela était nécessaire. 
 
-## Réalisation technique
-### Réalisation
+## <a id="realisation"></a>Réalisation technique
+### <a id="real"></a>Réalisation
 
 Afin de réaliser l'API de gestion des cours, nous avons opté pour la réalisation d'une API écrite en ReasonML et compilé en Javascript avec Bucklescript et NPM pour gestionnaire de dépendance. La réalisation initialement prévue en s'abstrayant des controllers grâce à GraphQL étant trop mal connue par notre équipe, nous nous sommes orientés vers une solution REST classique. 
 
 Nous nous sommes aidés de certaines librairies afin de réaliser cette API, notamment express pour la réalisation des controllers ou bien encore Knex pour simplifier les transactions avec la Base de données. Nous avions le choix entre plusieurs SGBD mais l'implémentation de notre stack technique ne nous imposant pas de choix particulier, nous avons choisi d'utiliser MySQL puisque gratuite et bien connue de nos équipes.
 
- ### Qualité du code
- ### Intégration
- ### Exploitation et Infrastructure
-## Bilan du projet
+Nous avons rencontré quelques problématiques au niveau de l'intégration, notamment du fait que certaines équipes étaient en retard sur leur travail et ne permettait pas un intégration optimale de nos fonctionnalités. En effet, l'intégration des rôles sur nos routes est resté en attente d'intégration car la route d'élévation de droit coté API d'authentification n'existait pas. Nous avons donc décidé de patienter afin de ne pas complètement bloquer les équipes devant se servir de notre API et ne disposant pas des tokens nécessaires au fonctionnement authentifié de notre API.
+
+ ### <a id="quality"></a>Qualité du code
+
+Afin de nous assurer de la pérennité et la non régression de nos routes, nous avons décidé de mettre en place des tests d'intégration nous assurant que les codes de retour, que le format de retour et que le contenu de la réponse correspondent à ce qui est attendu. Pour ce faire, nous avons décidé d'utiliser les collections de tests d'intégration de Postman.
+<img class="postman"
+     src="https://r00t4bl3.com/uploads/postman-295a12547c5f7c3320143dd0dbe54084.png"
+     alt="Postman nous a permi de réaliser nos tests en toute simplicité">
+
+ ### <a id="integration"></a>Intégration
+ ### <a id="exploit"></a>Exploitation et Infrastructure
+## <a id="bilan"></a>Bilan du projet

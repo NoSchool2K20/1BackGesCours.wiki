@@ -99,9 +99,16 @@ Notre équipe ayant eu le choix de l'infrastructure de déploiement, nous nous s
      src="https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png"
      alt="">
 
-Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure.
+Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure. Afin de garantir une stabilité dans nos environnements, nous avons utilisé deux serveurs AWS servant à la production et la préproduction. 
 
-Nous avons donc déployé deux applications, une de pre-production et une de production.
+Nous souhaitions également disposer d'une liberté totale au niveau du déploiement de notre solution. En effet, nous avons mis en place une stack Docker afin d'être en mesure de déployer notre application sur de multiples environnements sans soucis de dépendances. 
+
+<img class="docker"
+     src="https://humancoders-formations.s3.amazonaws.com/uploads/course/logo/75/formation-docker.png"
+     alt="">
+
+Nous avons donc mis en place une brique docker pour l'API ainsi que pour la base de données et déployons nos deux containers à l'aide d'un fichier docker-compose. 
+
 ## <a id="bilan"></a>Bilan du projet
 
 Après la fin de ses quatre mois pour développer le projet. Nous avons pu monter en compétence sur plusieurs points. 

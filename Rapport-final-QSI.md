@@ -32,9 +32,11 @@ Nous nous sommes également rendu disponibles pour ajouter certaines fonctionnal
 
 ## <a id="gestion"></a>Gestion de projet
 
-Afin de gérer ce projet, nous avons décider de fonctionner en agilité et avons adapté la méthodologie pour qu'elle corresponde à notre typologie de projet. En effet, la taille réduite de l'équipe et la taille relativement petite du projet nous à permis d'ajouter des ticket techniques et d'ajuster certains tickets sans pour autant effectuer des itérations. Nous avons donc crée un système de ticketing sur Jira afin que chacun ai connaissance de l'avancement et le domaine d'étude de chacun. 
+Afin de gérer ce projet, nous avons décider de fonctionner en agilité et avons adapté la méthodologie pour qu'elle corresponde à notre typologie de projet. En effet, la taille réduite de l'équipe et la taille relativement petite du projet nous à permis d'ajouter des ticket techniques et d'ajuster certains tickets sans pour autant effectuer des itérations. Nous avons donc crée un système de ticketing sur Trello afin que chacun ai connaissance de l'avancement et le domaine d'étude de chacun. 
 
-(Image du Jira)
+<img class="Trello"
+     src="https://zupimages.net/up/20/19/7yyd.png"
+     alt="">
 
 En plus des weekly meeting mis en place par l'équipe DSI, nous effectuions des weekly meetings juste après la rencontre précédemment citée afin de nous ajuster sur les objectifs pris lors de cette réunion. 
 

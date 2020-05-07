@@ -111,11 +111,8 @@ Nous avons donc mis en place une brique docker pour l'API ainsi que pour la base
 
 ## <a id="bilan"></a>Bilan du projet
 
-Après la fin de ses quatre mois pour développer le projet. Nous avons pu monter en compétence sur plusieurs points. 
-D'une part au niveau technologique, effectivement, nous avons prit connaissance d'un nouveau langage de programmation qui est ReasonML. Nous avons pu, grâce à ça, apprendre à chercher par nous même des solutions, mais également à discuter avec la communauté qui est très présente, notamment sur Discord. 
+Pour clôturer ces quatre mois de développement passés sur ce projet, nous pouvons relever que nous sommes très largement monté en compétence sur des sujets techniques tels que la programmation fonctionnelle et plus particulièrement sur ReasonML. Nous avons également appris à rechercher des réponses parmi une communauté et à changer notre manière de penser devant des problèmes ou des points de blocage. 
 
-Nous avons aussi appris à gérer nos moments de blocage, comme par exemple, au niveau de la CI, nous avons réussit à contourner les problèmes pour trouver des solutions adaptés.
+Nous avons également appris à gérer nos moments de blocage, comme par exemple, au niveau de la CI, nous avons réussi à contourner les problèmes pour trouver des solutions adaptées. D'une autre part, chacun de nous a pu prendre part au projet malgré des débordement de rôles. 
 
-D'une autre part, chacun de nous a pu prendre part au projet en ayant un rôle bien précis. Ce qui nous a permit de nous d'être chacun autonome mais également d'avoir une part de responsabilité au sein de ce projet comme si nous étions à même une entreprise. 
-
-Enfin, nous avons appris au niveau des relations humaines, nous avons eux certains moments critiques pendant le projet que nous avons su gérer avec parcimonie.
+Enfin, nous avons grandi au niveau des relations humaines, puisque nous avons du gérer quelques moments difficiles. Néanmoins, nous pensons avoir agi de la meilleure manière qui soit et avons toujours tenté de concilier les relations de groupes et l'avancement du projet. 

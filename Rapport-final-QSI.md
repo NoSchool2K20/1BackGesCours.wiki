@@ -15,7 +15,7 @@ Dans le cadre de la réalisation de sa plateforme de cours à distance, l'entrep
 
  - **Adrien Deblock** : Chargé de l'OPS et du développement de la solution
  - **Valentin Tartare** : Chargé de la chefferie de projet technique et du développement de la solution
- - **Axel Coeuret** : Chargé de la programmation d'insertion RabbitMQ
+ - **Axel Coeuret** : Chargé de l’émission de message RabbitMQ
 
 L’équipe de réalisation n'a eu aucun compte à rendre au client directement puisqu'une équipe DSI à été désignée comme coordinateurs. Lors de la phase de conception, il a été établi que notre équipe serait dépendante d'un service de gestion des droits auprès duquel nous devions authentifier l'accès à nos routes. 
 
@@ -65,7 +65,22 @@ Afin d'assurer la qualité de code, nous avons également effectué de la relect
 
  ### <a id="integration"></a>Intégration
 
-Le choix de l’intégration ayant été largement conditionné par les problèmes techniques, nous nous sommes tourné vers la solution de GitLab nous permettant de lancer un job de déploiement. En effet, la solution nous permettant de nous baser sur des conteneurs docker nous à très largement simplifié la tache et nous a permis de contourner les problèmes apporté par d'autres système de CI.
+Le choix de l’intégration ayant été largement conditionné par les problèmes techniques, nous nous sommes tourné vers la solution de GitLab nous permettant de lancer un job de déploiement. En effet, celle ci nous permettant de nous baser sur des conteneurs docker nous à très largement simplifié la tache et nous a permis de contourner les problèmes apporté par d'autres système de CI.
+
+<img class="CI gitlab"
+     src="https://zupimages.net/up/20/19/wz0a.png"
+     alt="">
+
+Notre CI se compose de 5 étapes : 
+
+- Une étape de build afin de s'assurer de la compilation du code poussé lors de nos développements. 
+- Une étape de déploiement sur un serveur de pré-production.
+- Le lancement des tests d'intégration POSTMAN
+- La poussée du code sur Github afin de le rendre disponible à l'organisation
+- Finalement, le déploiement sur un serveur de production.
+
+Etant donné la forte sollicitation de notre API, notre objectif était de maintenir un service viable sans discontinuitée.
+Nous avons donc décidé de créer ce pipeline de la sorte afin de disposer d'un environnement de recette sur lequel exécuter nos tests d’intégration qui valident de manière globale si il n'y a pas eu de régression et si le code devant être déployé est viable pour la production. Nous avons également distingué nos branches afin de ne pas déployer de travaux en cours ou des features non-intégrées au tronc commun (Qui ici était la branche master).
 
 
  ### <a id="exploit"></a>Exploitation et Infrastructure

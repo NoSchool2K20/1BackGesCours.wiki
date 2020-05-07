@@ -28,7 +28,7 @@ Dans le cadre de la réalisation des services, nous devions répondre aux Users 
  - En tant que « professeur », je peux créer un cours, dans le but d’ajouter un cours à un module de formation existant 
  -  En tant que « étudiant », je peux consulter les parcours, module et cours, afin de suivre un cours
 
-Nous nous sommes également rendu disponibles pour ajouter certaines fonctionnalités plus spécifiques pour les utilisateurs de nos services
+Nous nous sommes également rendu disponibles pour ajouter certaines fonctionnalités plus spécifiques pour les utilisateurs de nos services et avons comme spécifié crée une insertion de message dans un broker de message RabbitMQ.
 
 ## <a id="gestion"></a>Gestion de projet
 
@@ -58,6 +58,7 @@ Nous avons rencontré quelques problématiques au niveau de l'intégration, nota
  ### <a id="quality"></a>Qualité du code
 
 Afin d'assurer nos développements et de les versionner correctement, nous avons décidé de nous baser sur la méthodologie Git Flow et nous sommes appuyés sur la norme de rédaction de commit Karma. Nous n'avons pas poussé la méthodologie a son maximum puisque le projet était relativement court et nous n'étions pas nombreux à travailler dessus. Néanmoins, nous avons tenu a différencier nos features impactantes dans des branches distinctes afin de ne pas impacter le travail des autres développeurs.
+
 <img class="discord channel"
      src="https://zupimages.net/up/20/19/l6mw.png"
      alt="Discord, notre outil de communication privilégié">
@@ -98,5 +99,7 @@ Notre équipe ayant eu le choix de l'infrastructure de déploiement, nous nous s
      src="https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png"
      alt="">
 
-Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure. 
+Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure.
+
+Nous avons donc déployé deux  
 ## <a id="bilan"></a>Bilan du projet

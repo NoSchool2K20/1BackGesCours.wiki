@@ -55,6 +55,11 @@ Nous avons rencontré quelques problématiques au niveau de l'intégration, nota
 
  ### <a id="quality"></a>Qualité du code
 
+Afin d'assurer nos développements et de les versionner correctement, nous avons décidé de nous baser sur la méthodologie Git Flow et nous sommes appuyés sur la norme de rédaction de commit Karma. Nous n'avons pas poussé la méthodologie a son maximum puisque le projet était relativement court et nous n'étions pas nombreux à travailler dessus. Néanmoins, nous avons tenu a différencier nos features impactantes dans des branches distinctes afin de ne pas impacter le travail des autres développeurs.
+<img class="discord channel"
+     src="https://zupimages.net/up/20/19/l6mw.png"
+     alt="Discord, notre outil de communication privilégié">
+
 Afin de nous assurer de la pérennité et la non régression de nos routes, nous avons décidé de mettre en place des tests d'intégration nous assurant que les codes de retour, que le format de retour et que le contenu de la réponse correspondent à ce qui est attendu. Pour ce faire, nous avons décidé d'utiliser les collections de tests d'intégration de Postman.
 <img class="postman"
      src="https://r00t4bl3.com/uploads/postman-295a12547c5f7c3320143dd0dbe54084.png"

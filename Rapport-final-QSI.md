@@ -101,7 +101,7 @@ Notre équipe ayant eu le choix de l'infrastructure de déploiement, nous nous s
 
 Notre choix c'est tourné vers ce provider pour des raisons d'habitude et de connaissance puisque notre DevOPS était familier avec les offres cloud de AWS. Cela nous a permis de faire tourner notre API sans coûts de maintien de l'infrastructure et nous a également permis d'avoir le contrôle total de notre infrastructure.
 
-Nous avons donc déployé deux application, une de pre-production et une de production.
+Nous avons donc déployé deux applications, une de pre-production et une de production.
 ## <a id="bilan"></a>Bilan du projet
 
 Après la fin de ses quatre mois pour développer le projet. Nous avons pu monter en compétence sur plusieurs points. 

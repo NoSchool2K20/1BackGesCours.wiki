@@ -13,9 +13,9 @@
 
 Dans le cadre de la réalisation de sa plateforme de cours à distance, l'entreprise Not-Only-A-School à pris la decision de répartir la charge de réalisation sur différentes ESN. L'entreprise MIAGE-IT, spécialiste de la réalisation de projets WEB à été chargée de la conception d'une API chargée de fournir un service d'insertion et de consultation de cours. MIAGE-IT, après étude du besoin et de la charge de travail, à décidé d'affecter trois personnes à la réalisation de cette API. 
 
- - **Adrien Deblock** : Chargé de l'OPS
- - **Valentin Tartare** : Chargé de la chefferie de projet technique
- - **Axel Coeuret** : Chargé de l'analyse et de la programmation de la solution
+ - **Adrien Deblock** : Chargé de l'OPS et du développement de la solution
+ - **Valentin Tartare** : Chargé de la chefferie de projet technique et du développement de la solution
+ - **Axel Coeuret** : Chargé de la programmation d'insertion RabbitMQ
 
 L’équipe de réalisation n'a eu aucun compte à rendre au client directement puisqu'une équipe DSI à été désignée comme coordinateurs. Lors de la phase de conception, il a été établi que notre équipe serait dépendante d'un service de gestion des droits auprès duquel nous devions authentifier l'accès à nos routes. 
 
